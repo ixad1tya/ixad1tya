@@ -43,7 +43,7 @@ I am a Computer Science student with a strong interest in problem-solving, softw
 
 ## 📫 Connect With Me
 - LinkedIn: www.linkedin.com/in/ad1tya-rajput
-- Email: adiityarajput25@gmail,com
+- Email: adiityarajput25@gmail.com
 
 ---
 
